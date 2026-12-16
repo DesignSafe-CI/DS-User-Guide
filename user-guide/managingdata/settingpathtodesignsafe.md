@@ -6,7 +6,7 @@ There are five main locations for data transfers on DesignSafe — [My Data](#my
 
 ## Path to My Data { #mydata }
 
-1. Set Path to `/data/designsafe/mydata/<username>/`.
+1. Set Path to `/corral/projects/NHERI/shared/<username>/`.
 2. Replace `<username>` with your username.
     <br><small>The hostname for the location is data.tacc.utexas.edu.</small>
 
